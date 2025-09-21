@@ -1,13 +1,13 @@
 import './App.css'
 
+
 function App() {
-  return (
-    <div>
-      <h1>Showcase Your Mastery.</h1>
-      <h1>Get Connected</h1>
-      <p>Create your profile, showcase your skills, and let employers find you.</p>
-    </div>
-  )
+    return (
+        <div className="App">
+            
+            <h1>Welcome to My Website</h1>
+        </div>
+    );
 }
 
 export default App
